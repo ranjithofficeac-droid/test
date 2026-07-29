@@ -1,0 +1,8 @@
+okf_git_watcher/.venv/
+okf_git_watcher/__pycache__/
+okf_git_watcher/*.log
+okf_git_watcher.zip
+**/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
